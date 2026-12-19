@@ -186,5 +186,5 @@ def export_csv(report: dict[str, Any], output: Path | str) -> None:
         for item in report["findings"]:
             row = {"synthetic": "true", **{k: item[k] for k in keys}}
             row["rationale"] = "; ".join(row["rationale"])
-            # All strings come from validated token fields or fixed program text.
+            # Os textos são provenientes de campos validados ou constantes do programa.
             writer.writerow(row)
