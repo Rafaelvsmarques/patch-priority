@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "components": [
+    {"ecosystem": "python", "name": "mock-orders", "version": "1.2.0", "internet_exposed": true, "business_critical": true},
+    {"ecosystem": "python", "name": "mock-logger", "version": "2.0.0", "internet_exposed": false, "business_critical": false},
+    {"ecosystem": "javascript", "name": "mock-reports", "version": "3.1.4", "internet_exposed": false, "business_critical": true},
+    {"ecosystem": "python", "name": "mock-helper", "version": "1.0.0", "internet_exposed": false, "business_critical": false}
+  ]
+}

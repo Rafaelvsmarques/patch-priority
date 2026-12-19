@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "advisories": [
+    {"id": "MOCK-001", "ecosystem": "python", "name": "mock-orders", "introduced": "1.0.0", "fixed": "1.3.0", "severity": 8.5, "exploit_observed_mock": true},
+    {"id": "MOCK-002", "ecosystem": "python", "name": "mock-logger", "introduced": "1.5.0", "fixed": "2.0.0", "severity": 5.0, "exploit_observed_mock": false},
+    {"id": "MOCK-003", "ecosystem": "javascript", "name": "mock-reports", "introduced": "3.0.0", "fixed": null, "severity": 6.4, "exploit_observed_mock": false},
+    {"id": "MOCK-004", "ecosystem": "python", "name": "mock-orders", "introduced": "1.2.0", "fixed": "1.4.0", "severity": 3.0, "exploit_observed_mock": false}
+  ]
+}
