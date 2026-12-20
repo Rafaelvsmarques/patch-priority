@@ -43,7 +43,7 @@ def read_json(path: Path | str) -> dict[str, Any]:
         raise InputError("Input exceeds 2 MiB limit")
     try:
         result = json.loads(payload.decode("utf-8"), object_pairs_hook=_unique, parse_float=Decimal)
-    except (ValueError, UnicodeError, RecursionError) as e:
+    except (ValueError, UnicodeError, RecursionError, InvalidOperation) as e:
         raise InputError("Invalid JSON input") from e
     if not isinstance(result, dict):
         raise InputError("Input must be a JSON object")

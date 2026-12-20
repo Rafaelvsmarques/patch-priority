@@ -109,6 +109,13 @@ class TriageTests(unittest.TestCase):
             with self.assertRaises(InputError):
                 read_json(p)
 
+    def test_unrepresentable_decimal_is_invalid_json_input(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "bad.json"
+            p.write_text('{"severity":1e9999999999999999999999999999999999999999999}')
+            with self.assertRaises(InputError):
+                read_json(p)
+
     def test_export_no_overwrite_marker(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / "report.csv"
